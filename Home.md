@@ -116,7 +116,28 @@
 > 
 > @param upType (true：新建，false：修改)
 > 
-> 返回类型 : Survey
+> 返回类型 : Response
+
+**返回格式：json**
+
+>``
+
+##  当前用户已完成问卷列表，根据最后更新时间倒序排列
+
+> 接口地址：/api/v2/survey/user/{userId}/surveyFillingQuery
+>
+> 请求方式： GET
+>
+> 授权校验：有
+>
+**请求参数**
+> @param userId
+>
+> @param surveyId
+>
+> @param isSingle
+>
+> 返回类型 : List<SurveyFilling>
 
 **返回格式：json**
 
