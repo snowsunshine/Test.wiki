@@ -142,3 +142,24 @@
 **返回格式：json**
 
 >``
+
+##  根据交易所获取当前用户已完成问卷列表，根据最后更新时间倒序排列
+
+> 接口地址：/api/v2/survey/user/{userId}/surveyFillings
+>
+> 请求方式： GET
+>
+> 授权校验：有
+>
+**请求参数**
+> @param userId
+> @param ownerId
+> @param realm
+> @param type
+> @param isSingle
+>
+> 返回类型 : Response
+
+**返回格式：json**
+
+>``
