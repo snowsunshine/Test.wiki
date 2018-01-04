@@ -49,6 +49,26 @@
 > 返回类型 : List<Survey> 
 
 **返回格式：json**
+>``
+
+##  根据类型获取用户问卷
+
+> 接口地址：/api/v2/survey/userSurvey
+>
+> 请求方式： GET
+>
+> 授权校验：有
+>
+**请求参数**
+> @param ownerId 
+>
+> @param realm
+>
+> @param type
+>
+> 返回类型 : List<Survey> 
+
+**返回格式：json**
 
 >``
 
