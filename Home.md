@@ -8,14 +8,13 @@
 >
 > 授权校验：有
 >
-> 返回类型 : List<Survey> 
-
 **请求参数**
-
 > @param ownerId 
 >
 > @param realm
 >
+> 返回类型 : List<Survey> 
+
 **返回格式：json**
 
 ##  获取用户问卷
@@ -26,14 +25,12 @@
 >
 > 授权校验：有
 >
-> 返回类型 : List<Survey> 
 **请求参数**
-
 > @param status
 >
+> 返回类型 : List<Survey> 
 
 **返回格式：json**
-
 >``
 
 ##  获取用户必要问卷
@@ -43,6 +40,11 @@
 > 请求方式： GET
 >
 > 授权校验：有
+>
+**请求参数**
+> @param ownerId 
+>
+> @param realm
 >
 > 返回类型 : List<Survey> 
 
