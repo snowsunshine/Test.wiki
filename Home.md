@@ -8,17 +8,35 @@
 >
 > 授权校验：有
 >
-> 返回类型 : list
+> 返回类型 : List<Survey> 
 
 **请求参数**
 
-> @param ownerId
+> @param ownerId 
 >
 > @param realm
 >
 **返回格式：json**
 
-##  获取问卷ID
+##  获取用户问卷
+
+> 接口地址：/api/v2/survey/getSurvey
+>
+> 请求方式： GET
+>
+> 授权校验：有
+>
+> 返回类型 : List<Survey> 
+**请求参数**
+
+> @param status
+>
+
+**返回格式：json**
+
+>``
+
+##  获取用户必要问卷
 
 > 接口地址：/api/v2/survey/userMustSurvey
 >
@@ -26,7 +44,7 @@
 >
 > 授权校验：有
 >
-> 返回类型 : list
+> 返回类型 : List<Survey> 
 
 **返回格式：json**
 
