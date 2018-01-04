@@ -153,9 +153,13 @@
 >
 **请求参数**
 > @param userId
+>
 > @param ownerId
+>
 > @param realm
+>
 > @param type
+>
 > @param isSingle
 >
 > 返回类型 : Response
