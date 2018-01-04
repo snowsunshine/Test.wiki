@@ -17,7 +17,7 @@
 
 **返回格式：json**
 
-##  获取用户问卷
+##  根据状态获取用户问卷
 
 > 接口地址：/api/v2/survey/getSurvey
 >
@@ -72,3 +72,52 @@
 
 >``
 
+##  获取问卷详细信息
+
+> 接口地址：/api/v2/survey/{id}
+>
+> 请求方式： GET
+>
+> 授权校验：有
+>
+**请求参数**
+> @param id 
+>
+> 返回类型 : Survey
+
+**返回格式：json**
+
+>``
+
+## 填写调查问卷
+
+> 接口地址：/api/v2/survey/user/{userId}/surveyFillingUpdate
+>
+> 请求方式： POST
+>
+> 授权校验：有
+>
+**请求参数**
+> @param id
+> 
+> @param userId
+> 
+> @param surveyId
+> 
+> @param fillingStatus
+> 
+> @param score
+> 
+> @param rank
+> 
+> @param content
+> 
+> @param surveyFillingId
+> 
+> @param upType (true：新建，false：修改)
+> 
+> 返回类型 : Survey
+
+**返回格式：json**
+
+>``
